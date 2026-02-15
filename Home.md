@@ -1,1 +1,1 @@
-Welcome to the 2026S-Nexus wiki!
+# AI Journal – Pace University Capstone Project
