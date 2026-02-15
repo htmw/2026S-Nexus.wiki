@@ -34,8 +34,8 @@ An overview how you are going to implement your project.
 # CS691 Deliverables
 ## Presentations
 ### Sprint 0
-* Watch Deliverable 0 Presentation Video  | Download the presentation video  
-* [View Deliverable 0 Presentation Slide as PPT](https://www.canva.com/design/DAHBQlj4Dpg/fG6PCPHJz1qSJZx2Wbxeiw/view?utm_content=DAHBQlj4Dpg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d464860d7) | View Deliverable 0 Presentation Slide as PDF
+0a. Watch Deliverable 0 Presentation Video  | Download the presentation video  
+0b. [View Deliverable 0 Presentation Slide as PPT](https://www.canva.com/design/DAHBQlj4Dpg/fG6PCPHJz1qSJZx2Wbxeiw/view?utm_content=DAHBQlj4Dpg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d464860d7) | View Deliverable 0 Presentation Slide as PDF
           
 ## Retrospectives
 * Watch Sprint 0 Retrospective Video | Download the presentation video
