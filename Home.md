@@ -8,7 +8,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 # Team Members
 |<img width="200" height="200" alt="Wong" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Henry-Wong.png.webp" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> |
 | :---: | :---: | :---: | :---: |
-| **Henry Wong** <br> (hwong@pace.edu) <br> Project Manager | **Krishna Pothana** <br> (kp94359n@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (ck04429n@pace.edu) <br> Developer/Tester | ** Rafaela Pereira de Hollanda Mello ** <br> (rp01885n@pace.edu) <br> Team Leader/Developer |
+| **Henry Wong** <br> (hwong@pace.edu) <br> Project Manager | **Krishna Pothana** <br> (kp94359n@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (ck04429n@pace.edu) <br> Developer/Tester | **Rafaela Pereira de Hollanda Mello** <br> (rp01885n@pace.edu) <br> Team Leader/Developer |
 
 |<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> |<img width="200" height="200" alt="Sai" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" />
 | :---: | :---: | :---: |
