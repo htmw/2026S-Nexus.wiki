@@ -41,4 +41,4 @@ An overview how you are going to implement your project.
 * Watch Sprint 0 Retrospective Video | Download the presentation video
 
 ## Team Working Agreement
-* [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/documents/Team%20Working%20Agreement.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/documents/Team%20Working%20Agreement.pdf)
+* [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/documents/Team%20Working%20Agreement.docx) | [Team Working Agreement as PDF](Documents/Team Working Agreement.pdf)
