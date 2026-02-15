@@ -5,13 +5,12 @@ For individuals who struggle to understand and manage their emotions, the AI-pow
 is a smart, emotion-tracking tool that provides real-time sentiment analysis, mood visualization, and actionable insights.
 Unlike traditional journaling apps that lack emotional analytics or structure, our application combines journaling with AI-driven insights to help users recognize patterns, prevent burnout, and improve emotional well-being.
 
-
 # Team Members
-|<img width="200" height="200" alt="Wong" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> |
+|<img width="200" height="200" alt="Wong" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> |
 | :---: | :---: | :---: | :---: |
 | **Henry Wong** <br> (email@pace.edu) <br> Project Manager | **Krishna LastName** <br> (email@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (email@pace.edu) <br> Developer/Tester | **Rafaella Hollanda** <br> (email@pace.edu) <br> Team Leader/Developer |
 
-|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> |<img width="200" height="200" alt="Sai" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" />
+|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" /> |<img width="200" height="200" alt="Sai" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" />
 | :---: | :---: | :---: |
 | **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (email@pace.edu) <br> AI Generalist | **Sai LastName** <br> (email@pace.edu) <br> Developer |
 
