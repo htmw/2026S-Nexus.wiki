@@ -1,7 +1,9 @@
 # Mind Mirror – Pace University Capstone Project
 
 # Project Description
-Our project is an AI-powered journaling application that helps users understand and manage their emotions. It combines quick journaling with real-time sentiment analysis, mood tracking, and data visualization to promote emotional well-being and self-awareness.
+For individuals who struggle to understand and manage their emotions, the AI-powered journaling application
+is a smart, emotion-tracking tool that provides real-time sentiment analysis, mood visualization, and actionable insights.
+Unlike traditional journaling apps that lack emotional analytics or structure, our application combines journaling with AI-driven insights to help users recognize patterns, prevent burnout, and improve emotional well-being.
 
 # Team Members
 |<img width="200" height="200" alt="Wong" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> |
@@ -35,3 +37,8 @@ An overview how you are going to implement your project.
 * Watch Deliverable 0 Presentation Video  | Download the presentation video  
 * [View Deliverable 0 Presentation Slide as PPT](https://www.canva.com/design/DAHBQlj4Dpg/fG6PCPHJz1qSJZx2Wbxeiw/view?utm_content=DAHBQlj4Dpg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d464860d7) | View Deliverable 0 Presentation Slide as PDF
           
+## Retrospectives
+* Watch Sprint 0 Retrospective Video | Download the presentation video
+
+## Team Working Agreement
+* Team Working Agreement as Word Document | Team Working Agreement as PDF
