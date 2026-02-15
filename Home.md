@@ -4,7 +4,34 @@
 Our project is an AI-powered journaling application that helps users understand and manage their emotions. It combines quick journaling with real-time sentiment analysis, mood tracking, and data visualization to promote emotional well-being and self-awareness.
 
 # Team Members
+|<img width="200" height="200" alt="Wong" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> |
+| :---: | :---: | :---: | :---: |
+| **Henry Wong** <br> (email@pace.edu) <br> Project Manager | **Krishna LastName** <br> (email@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (email@pace.edu) <br> Developer/Tester | **Rafaella Hollanda** <br> (email@pace.edu) <br> Team Leader/Developer |
 
-| ![alt](url) | ![Member 2](link-to-image) | ![Member 3](link-to-image) | ![Member 4](link-to-image) | ![Member 5](link-to-image) | ![Member 6](link-to-image) | ![Member 7](link-to-image)
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Henry Wong** <br> (email@pace.edu) <br> Project Manager | **Krishna LastName** <br> (email@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (email@pace.edu) <br> Developer/Tester | **Rafaella Hollanda** <br> (email@pace.edu) <br> Team Leader/Developer | **Vanessa Agbugba** <br> (email@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (email@pace.edu) <br> AI Generalist | **Sai LastName** <br> (email@pace.edu) <br> Developer |
+|<img width="200" height="200" alt="Vanessa" src="https://github.com/user-attachments/assets/91ca6432-8a31-4c54-830a-ee48583fc9b8" />|<img width="200" height="200" alt="Sanket" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" /> |<img width="200" height="200" alt="Sai" src="https://github.com/user-attachments/assets/18f8e6fc-9b39-489b-aca0-585d5342b7f4" />
+| :---: | :---: | :---: |
+| **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (email@pace.edu) <br> AI Generalist | **Sai LastName** <br> (email@pace.edu) <br> Developer |
+
+# Project Design
+An overview how you are going to implement your project.
+
+# Languages & Tools
+## Front End
+<img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />  
+
+## Back End
+<img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original-wordmark.svg" /> <img width="60" height="60" src="https://github.com/user-attachments/assets/27699e33-1233-43c4-99f7-c0f829875dec"/> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/huggingface/FFAE1A" width="40"/>
+         
+## Database
+<img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" />        
+
+## Tools
+<img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/discord/5865F2"/> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/whatsapp/25D366"/>
+
+          
+# CS691 Deliverables
+## Presentations
+### Sprint 0
+* Watch Deliverable 0 Presentation Video  | Download the presentation video  
+* [View Deliverable 0 Presentation Slide as PPT](https://www.canva.com/design/DAHBQlj4Dpg/fG6PCPHJz1qSJZx2Wbxeiw/view?utm_content=DAHBQlj4Dpg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d464860d7) | View Deliverable 0 Presentation Slide as PDF
+          
