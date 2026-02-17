@@ -15,7 +15,17 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 | **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (sm05734n@pace.edu) <br> AI Generalist | **Sai LastName** <br> (email@pace.edu) <br> Developer |
 
 # Project Design
-An overview how you are going to implement your project.
+
+**MindMirror** is a web-based AI-powered emotional check-in platform that combines daily mood ratings with real-time sentiment analysis. The system enables users to track emotional patterns over time through structured data and visual insights.
+
+**Core Design**
+* **Simple Daily Check-In:** Users submit a mood rating (0–5) and optional short reflection.
+
+* **AI Integration:** A pretrained NLP model analyzes text and generates a sentiment score.
+
+* **Dashboard Analytics:** Visualizes mood trends, sentiment trends, and behavioral patterns.
+
+* **Personalized Insights:** Provides short, supportive suggestions based on detected emotion.
 
 # Languages & Tools
 ## Front End
