@@ -45,7 +45,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 ## Presentations
 ### Sprint 0
 0a. Watch Deliverable 0 Presentation Video  | Download the presentation video  
-0b. [View Deliverable 0 Presentation Slide as PPT](https://www.canva.com/design/DAHBQlj4Dpg/fG6PCPHJz1qSJZx2Wbxeiw/view?utm_content=DAHBQlj4Dpg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8d464860d7) | [View Deliverable 0 Presentation Slide as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
+0b. [View Deliverable 0 Presentation Slide as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View Deliverable 0 Presentation Slide as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
           
 ## Retrospectives
 * Watch Sprint 0 Retrospective Video | Download the presentation video
