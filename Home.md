@@ -44,16 +44,53 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 # CS691 Deliverables
 ## Presentations
 ### Sprint 0
-0a. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=288uE14XO_k)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
+1a. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=288uE14XO_k)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
 
-0b. [View Deliverable 0 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
+1b. [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
 
 ### Sprint 1
+2a. [Watch Deliverable 2 Presentation Video]()  | [Download the presentation video]()
 
-1a.[Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint 1 planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
+2b. [View Deliverable 2 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
+
+2c. [View our Prototype]()
+
+2d. [View our Demo (Youtube)]() | [View our Demo (Github)]()
+
+2e. [Sprint 1 Source Code]()
+
+
+## Sprint Burndown Charts and Completed Tasks
+
+-  [Sprint 0 Completed Tasks]()
+-  [Sprint 1 Burndown Chart and Completed Tasks]()
+
+
+### Sprint Planning
+
+- [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
           
 ## Retrospectives
-* [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Sprint 0 Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
+* [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
+* [Watch Sprint 1 Retrospective Video]() | [Download the Retrospective video]()
+
 
 ## Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement%20.pdf)
+
+## Architecture Diagram
+* [Conceptual Diagram]()
+* [Sequence Diagram]()
+
+### Additional Project Artifacts
+
+## Product Personas 
+* [Persona 1]()
+* [Persona 2]()
+* [Persona 3]()
+
+## User Stories w/ Acceptance Criteria
+* [View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
+
+## Application Test Cases
+* [View Test Cases Spreadsheet as PDF]() | [View Test Cases Spreadsheet as Excel Workbook]()
