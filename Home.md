@@ -1,4 +1,4 @@
-# Mind Mirror – Pace University Capstone Project
+# Mind Mirror
 
 # Project Description
 For individuals who struggle to understand and manage their emotions, the AI-powered journaling application
