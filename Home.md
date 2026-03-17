@@ -88,6 +88,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Persona 1]()
 * [Persona 2]()
 * [Persona 3]()
+* [Persona 4]()
 
 ## User Stories w/ Acceptance Criteria
 * [View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
