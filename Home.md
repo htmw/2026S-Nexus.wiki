@@ -10,7 +10,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 | :---: | :---: | :---: | :---: |
 | **Henry Wong** <br> (hwong@pace.edu) <br> AI Consultant | **Krishna Pothana** <br> (kp94359n@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (ck04429n@pace.edu) <br> Developer/Tester | **Rafaela Pereira de Hollanda Mello** <br> (rp01885n@pace.edu) <br> Team Leader/Developer |
 
-|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/sanket.jpg" /> |<img width="200" height="200" alt="Sai" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" />
+|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/sanket2.jpg" /> |<img width="200" height="200" alt="Sai" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" />
 | :---: | :---: | :---: |
 | **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (sm05734n@pace.edu) <br> AI Generalist | **Sai LastName** <br> (email@pace.edu) <br> Developer |
 
