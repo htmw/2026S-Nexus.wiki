@@ -79,8 +79,11 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20.pdf)
 
 ## Architecture Diagrams
-* [Conceptual Diagram]()
-* [Sequence Diagram]()
+* [Context Diagram](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Architecture%20Diagrams/Context%20Diagram.pdf)
+* [Architecture Diagram](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Architecture%20Diagrams/Architecture%20Diagram.pdf)
+* [ER Diagram](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Architecture%20Diagrams/ER%20Diagram.pdf)
+* [Sequence Diagram - Journal Entry](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Architecture%20Diagrams/Sequence%20Diagram%20Journal%20Entry.pdf)
+* [Sequence Diagram - Dashboard](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Architecture%20Diagrams/Sequence%20Diagram%20Dashboard.pdf)
 
 # Additional Project Artifacts
 
