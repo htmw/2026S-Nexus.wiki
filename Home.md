@@ -86,9 +86,9 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ## Product Personas 
 * [Persona 1](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Self%20Improvement%20Enthusiast%20Persona.pdf)
-* [Persona 2]()
-* [Persona 3]()
-* [Persona 4]()
+* [Persona 2](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Student%20Persona.pdf)
+* [Persona 3](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Working%20Parent%20Persona.pdf)
+* [Persona 4](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Working%20Professional%20Persona.pdf)
 
 ## User Stories w/ Acceptance Criteria
 * [View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
