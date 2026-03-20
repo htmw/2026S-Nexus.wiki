@@ -53,11 +53,11 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 2b. [View Deliverable 2 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
 
-2c. [View our Prototype]()
+2c. [View our Prototype]() 
 
 2d. [View our Demo (Youtube)]() | [View our Demo (Github)]()
 
-2e. [Sprint 1 Source Code]()
+2e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
 
 ## Sprint Burndown Charts and Completed Tasks
