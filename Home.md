@@ -94,12 +94,12 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Persona 4](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Working%20Professional%20Persona.pdf)
 
 ## User Stories w/ Acceptance Criteria
-* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Stories/User%20Stories%20-%20Sprint%201.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=JZKIkm)
+* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Stories/User%20Stories%20-%20Sprint%201.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=q2nfvJ&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
 ## Application Test Cases
 ### Sprint 1
-* [View Test Case 1 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%201.pdf) | [View Test Case 1 Spreadsheet as Excel Workbook]()
-* [View Test Case 2 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%202.pdf) | [View Test Case 2 Spreadsheet as Excel Workbook]()
-* [View Test Case 3 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%203.pdf) | [View Test Case 3 Spreadsheet as Excel Workbook]()
-* [View Test Case 4 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%204.pdf) | [View Test Case 4 Spreadsheet as Excel Workbook]()
-* [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook]()
+* [View Test Case 1 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%201.pdf) | [View Test Case 1 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=LIwqgl&nav=MTVfe0REQzIxOEVFLUM3MEItNEYwOC1BMEMxLTRGNzEwMkM4NDMzQ30)
+* [View Test Case 2 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%202.pdf) | [View Test Case 2 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=9LdqXO&nav=MTVfezQyNEU4NDIyLTYxNTAtNDEyMy05NUU1LUM5MzgyQUYwMTQ3M30)
+* [View Test Case 3 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%203.pdf) | [View Test Case 3 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=dzAm0r&nav=MTVfezRGODEwMkMxLTA5NTMtNDY3MC04NTNBLTczMDk0MTRBQTZBRn0)
+* [View Test Case 4 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%204.pdf) | [View Test Case 4 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=XM3wQz&nav=MTVfe0MwQTk0NkQ2LTRBNkYtNDMwQy1CMTU2LTA4MUZFNUZBRTk1M30)
+* [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=hK66DH&nav=MTVfezJGQTUxMTlCLUU0OTQtNEMzOC1BM0RFLTQzQjE5RjM5QTc5M30)
