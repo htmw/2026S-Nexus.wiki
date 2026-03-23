@@ -94,7 +94,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Persona 4](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Personas/Working%20Professional%20Persona.pdf)
 
 ## User Stories w/ Acceptance Criteria
-* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Stories/User%20Stories%20-%20Sprint%201.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Stories/User%20Stories%20-%20Sprint%201.xlsx)
+* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20Stories/User%20Stories%20-%20Sprint%201.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=JZKIkm)
 
 ## Application Test Cases
 ### Sprint 1
