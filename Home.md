@@ -61,9 +61,13 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 
 ## Sprint Burndown Charts and Completed Tasks
+### Sprint 0
 
 -  [Sprint 0 Completed Tasks](https://pace-team-ambb0jyt.atlassian.net/jira/software/projects/TN/boards/34/backlog?atlOrigin=eyJpIjoiMmI5NTIwZDJlMWQ0NDZiM2EzMTZiNGM5YjdiN2U4N2YiLCJwIjoiaiJ9)
--  [Sprint 1 Burndown Chart and Completed Tasks]()
+
+### Sprint 1
+-  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
+- [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
 
 
 ### Sprint Planning
