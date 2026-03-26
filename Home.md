@@ -51,7 +51,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 ### Sprint 1
 2a. [Watch Deliverable 2 Presentation Video]()  | [Download the presentation video]()
 
-2b. [View Deliverable 2 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
+2b. [View Deliverable 2 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Slides.pdf)
 
 2c. [View our Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
 
