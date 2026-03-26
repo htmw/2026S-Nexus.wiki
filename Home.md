@@ -55,7 +55,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 2c. [View our Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
 
-2d. [View our Demo] (https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) | [View our Demo] (https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%201%20Demo.MP4)
+2d. [View our Demo](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) | [View our Demo](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%201%20Demo.MP4)
 
 2e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
