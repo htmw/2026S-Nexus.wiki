@@ -67,7 +67,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ### Sprint 1
 -  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
-- [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
+- [Sprint 1 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
 
 
 ### Sprint Planning
