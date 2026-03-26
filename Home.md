@@ -44,7 +44,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 # CS691 Deliverables
 ## Presentations
 ### Sprint 0
-1a. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=288uE14XO_k)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
+1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/ch9hf-Y9i48?si=I_F8Hb-7Taj28Wwc)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
 
 1b. [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
 
@@ -53,9 +53,9 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 2b. [View Deliverable 2 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
 
-2c. [View our Prototype]() 
+2c. [View our Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
 
-2d. [View our Demo (Youtube)]() | [View our Demo (Github)]()
+2d. [View our Demo (https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7)] | [View our Demo (Github)]
 
 2e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
