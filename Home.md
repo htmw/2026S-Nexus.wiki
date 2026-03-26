@@ -44,7 +44,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
 
 ### Sprint 1
-* [Watch Deliverable 2 Presentation Video](https://youtu.be/288uE14XO_k?si=Czkk08yGWClYdscG)  | [Download the presentation video]()
+* [Watch Deliverable 2 Presentation Video](https://youtu.be/288uE14XO_k?si=Czkk08yGWClYdscG)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-1%20Recording.mp4)
 * [View Deliverable 2 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Slides.pdf)
 * [Watch Sprint 1 Demo](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) | [Download Sprint 1 Demo](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%201%20Demo.MP4)
 * [Sprint 1 Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
