@@ -20,11 +20,8 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 **Core Design**
 * **Simple Daily Check-In:** Users submit a mood rating (0–5) and optional short reflection.
-
 * **AI Integration:** A pretrained NLP model analyzes text and generates a sentiment score.
-
 * **Dashboard Analytics:** Visualizes mood trends, sentiment trends, and behavioral patterns.
-
 * **Personalized Insights:** Provides short, supportive suggestions based on detected emotion.
 
 # Languages & Tools
@@ -39,45 +36,31 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ## Tools
 <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/discord/5865F2"/> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/whatsapp/25D366"/>
-
           
 # CS691 Deliverables
 ## Presentations
 ### Sprint 0
-1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/ch9hf-Y9i48?si=I_F8Hb-7Taj28Wwc)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
-
-1b. [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
+* [Watch Deliverable 1 Presentation Video](https://youtu.be/ch9hf-Y9i48?si=I_F8Hb-7Taj28Wwc)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
+* [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
 
 ### Sprint 1
-2a. [Watch Deliverable 2 Presentation Video](https://youtu.be/288uE14XO_k?si=Czkk08yGWClYdscG)  | [Download the presentation video]()
-
-2b. [View Deliverable 2 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Slides.pdf)
-
-2c. [View our Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
-
-2d. [View our Demo](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) | [View our Demo](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%201%20Demo.MP4)
-
-2e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
-
+* [Watch Deliverable 2 Presentation Video](https://youtu.be/288uE14XO_k?si=Czkk08yGWClYdscG)  | [Download the presentation video]()
+* [View Deliverable 2 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%201%20Slides.pdf)
+* [Watch Sprint 1 Demo](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) | [Download Sprint 1 Demo](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%201%20Demo.MP4)
+* [Sprint 1 Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
+* [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
 ## Sprint Burndown Charts and Completed Tasks
-### Sprint 0
 
--  [Sprint 0 Completed Tasks](https://pace-team-ambb0jyt.atlassian.net/jira/software/projects/TN/boards/34/backlog?atlOrigin=eyJpIjoiMmI5NTIwZDJlMWQ0NDZiM2EzMTZiNGM5YjdiN2U4N2YiLCJwIjoiaiJ9)
+*  [Sprint 0 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Tasks.jpg)
+*  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf) | [Sprint 1 Completed Tasks]()
 
-### Sprint 1
--  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
-- [Sprint 1 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf)
-
-
-### Sprint Planning
-
-- [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
+## Sprint Planning
+* [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
           
 ## Retrospectives
 * [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
 * [Watch Sprint 1 Retrospective Video]() | [Download the Retrospective video]()
-
 
 ## Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20.pdf)
