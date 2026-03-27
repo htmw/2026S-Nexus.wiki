@@ -41,7 +41,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 ## Presentations
 ### Sprint 0
 * [Watch Deliverable 1 Presentation Video](https://youtu.be/ch9hf-Y9i48?si=I_F8Hb-7Taj28Wwc)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-0%20Recording.mp4)
-* [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf)
+* [View Deliverable 1 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Slides.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%200%20Presentation.pdf) 
 
 ### Sprint 1
 * [Watch Deliverable 2 Presentation Video](https://youtu.be/288uE14XO_k?si=Czkk08yGWClYdscG)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-1%20Recording.mp4)
@@ -60,7 +60,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
           
 ## Retrospectives
 * [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
-* [Watch Sprint 1 Retrospective Video]() | [Download the Retrospective video]()
+* [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
 
 ## Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20.pdf)
