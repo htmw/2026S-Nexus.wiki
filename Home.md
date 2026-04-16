@@ -40,7 +40,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 # Mind Mirror Final Artifacts
 ## Application Manuals
 ### Mind Mirror Technical Paper
-[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]()
+[View Technical Paper as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Technical%20Paper/Technical%20Paper%20-%20Mind%20Mirror.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Technical%20Paper/Technical%20Paper%20-%20Mind%20Mirror.docx)
 
 # CS691 Deliverables
 ## Presentations
