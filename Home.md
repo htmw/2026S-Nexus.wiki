@@ -66,7 +66,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 *  [Sprint 0 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Tasks.jpg)
 *  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%201%20Taks%20Completed.JPG)
-*  [Sprint 2 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%202%20Burndown%20Chart.pdf) | [Sprint 2 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%202%20Completed%20Tasks.png)
+*  [Sprint 2 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%202%20Burndown%20Chart.pdf) | [Sprint 2 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%202%20Completed%20Tasks-.png)
 
 ## Sprint Planning
 * [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
