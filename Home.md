@@ -36,7 +36,12 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ## Tools
 <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/discord/5865F2"/> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/whatsapp/25D366"/>
-          
+
+# Mind Mirror Final Artifacts
+## Application Manuals
+### Mind Mirror Technical Paper
+* [View Technical Paper as PDF]() | [Download Technical Paper as Word Document]()
+
 # CS691 Deliverables
 ## Presentations
 ### Sprint 0
@@ -50,10 +55,18 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Sprint 1 Prototype](https://youtu.be/KfUrnQxYIyY?si=NbWz5MAF7ZNi5ot7) 
 * [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
+### Sprint 2
+* [Watch Deliverable 3 Presentation Video]()  | [Download the presentation video]()
+* [View Deliverable 3 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
+* [Watch Sprint 2 Demo]()
+* [Sprint 2 Prototype]() 
+* [Sprint 2 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
+
 ## Sprint Burndown Charts and Completed Tasks
 
 *  [Sprint 0 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Tasks.jpg)
 *  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%201%20Taks%20Completed.JPG)
+*  [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
 
 ## Sprint Planning
 * [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
@@ -62,6 +75,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 ## Retrospectives
 * [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
 * [Watch Sprint 1 Retrospective Video](https://youtu.be/gKYW0aPg3P0) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint-1%20Retrospective.mp4)
+* [Watch Sprint 2 Retrospective Video]() | [Download the Retrospective video]()
 
 ## Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20.pdf)
@@ -91,3 +105,5 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [View Test Case 3 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%203.pdf) | [View Test Case 3 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=dzAm0r&nav=MTVfezRGODEwMkMxLTA5NTMtNDY3MC04NTNBLTczMDk0MTRBQTZBRn0)
 * [View Test Case 4 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20Test%204.pdf) | [View Test Case 4 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=XM3wQz&nav=MTVfe0MwQTk0NkQ2LTRBNkYtNDMwQy1CMTU2LTA4MUZFNUZBRTk1M30)
 * [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=hK66DH&nav=MTVfezJGQTUxMTlCLUU0OTQtNEMzOC1BM0RFLTQzQjE5RjM5QTc5M30)
+
+### Sprint 2
