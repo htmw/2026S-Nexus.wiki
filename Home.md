@@ -57,7 +57,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ### Sprint 2
 * [Watch Deliverable 3 Presentation Video](https://youtu.be/_39paB-kvrk)  | [Download the presentation video]()
-* [View Deliverable 3 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%202%20Presentation.pptx)) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%202%20Slides.pdf)
+* [View Deliverable 3 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%202%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%202%20Slides.pdf)
 * [Watch Sprint 2 Demo](https://youtu.be/sVgT6JEAQx4?si=tXPYQVUDwVDY0yAi) | [Download Sprint 2 Demo]()
 * [Sprint 2 Prototype](https://youtu.be/sVgT6JEAQx4?si=tXPYQVUDwVDY0yAi) 
 * [Sprint 2 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
@@ -107,3 +107,9 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%201%20test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook](https://1drv.ms/x/c/c30f4680ccc79b8c/IQC9fztrzBx4Rrh7wy889blgAWKdZ5Khnt9L0mDcJNT6C-c?e=hK66DH&nav=MTVfezJGQTUxMTlCLUU0OTQtNEMzOC1BM0RFLTQzQjE5RjM5QTc5M30)
 
 ### Sprint 2
+* [View Test Case 1 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%201.pdf) | [View Test Case 1 Spreadsheet as Excel Workbook]()
+* [View Test Case 2 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%202.pdf | [View Test Case 2 Spreadsheet as Excel Workbook]()
+* [View Test Case 3 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%203.pdf) | [View Test Case 3 Spreadsheet as Excel Workbook]()
+* [View Test Case 4 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%204.pdf) | [View Test Case 4 Spreadsheet as Excel Workbook]()
+* [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook]()
+* [View Test Case 6 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%206.pdf) | [View Test Case 6 Spreadsheet as Excel Workbook]()
