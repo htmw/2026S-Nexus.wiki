@@ -56,7 +56,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Sprint 1 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
 ### Sprint 2
-* [Watch Deliverable 3 Presentation Video]()  | [Download the presentation video]()
+* [Watch Deliverable 3 Presentation Video](https://youtu.be/_39paB-kvrk)  | [Download the presentation video]()
 * [View Deliverable 3 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
 * [Watch Sprint 2 Demo]()
 * [Sprint 2 Prototype]() 
