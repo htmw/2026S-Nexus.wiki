@@ -108,7 +108,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 ### Sprint 2
 * [View Test Case 1 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%201.pdf) | [View Test Case 1 Spreadsheet as Excel Workbook]()
-* [View Test Case 2 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%202.pdf | [View Test Case 2 Spreadsheet as Excel Workbook]()
+* [View Test Case 2 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%202.pdf) | [View Test Case 2 Spreadsheet as Excel Workbook]()
 * [View Test Case 3 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%203.pdf) | [View Test Case 3 Spreadsheet as Excel Workbook]()
 * [View Test Case 4 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%204.pdf) | [View Test Case 4 Spreadsheet as Excel Workbook]()
 * [View Test Case 5 Spreadsheet as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Test%20Cases/Sprint%202%20Test%205.pdf) | [View Test Case 5 Spreadsheet as Excel Workbook]()
