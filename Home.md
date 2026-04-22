@@ -71,7 +71,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 ## Sprint Planning
 * [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
 * [Watch Sprint 2 Planning Video](https://youtu.be/XokLmsMpU0I?si=g63Mke-uNrgecC_5) | [Download the Sprint Planning Video]() 
-* [Watch Sprint 2 Planning Video](https://youtu.be/ZUpOox24b-c) | [Download the Sprint Planning Video]() 
+* [Watch Sprint 2 Planning Video](https://youtu.be/ZUpOox24b-c) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/tree/main/Documents/Sprint%20Planning) 
           
 ## Retrospectives
 * [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
