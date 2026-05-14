@@ -38,7 +38,15 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/discord/5865F2"/> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" /> <img width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> <img width="60" height="60" src="https://cdn.simpleicons.org/whatsapp/25D366"/>
 
 # Mind Mirror Final Artifacts
+### Final MVP Demo
+[Watch MVP Demo Video]() | [Download MVP Demo Video]()
 ## Application Manuals
+### User Manual
+[View User Manual as PDF]() | [Download User Manual as Word Document]()
+### Deployment Manual
+[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+### API Documentation
+[View API Documentation as PDF]() | [Download API Documentation as Word Document]()
 ### Mind Mirror Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Technical%20Paper/Technical%20Paper%20-%20Mind%20Mirror.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Technical%20Paper/Technical%20Paper%20-%20Mind%20Mirror.docx)
 
@@ -62,21 +70,30 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Sprint 2 Prototype](https://youtu.be/sVgT6JEAQx4?si=tXPYQVUDwVDY0yAi) 
 * [Sprint 2 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
+### Sprint 3
+* [Watch Deliverable 4 Presentation Video]()  | [Download the presentation video]()
+* [View Deliverable 4 Presentation Slides as PPT]() | [View the presentation slides as PDF]()
+* [Watch MVP Demo]() | [Download MVP Demo]()
+* [Sprint 3 Prototype]() 
+* [Sprint 3 Source Code]()
+
 ## Sprint Burndown Charts and Completed Tasks
 
 *  [Sprint 0 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Tasks.jpg)
 *  [Sprint 1 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%201%20Burndown%20Chart.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%201%20Taks%20Completed.JPG)
 *  [Sprint 2 Burndown Chart](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Burndown%20Charts/Sprint%202%20Burndown%20Chart.pdf) | [Sprint 2 Completed Tasks](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Completed%20Tasks/Sprint%202%20Completed%20Tasks-.png)
+*  [Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
 
 ## Sprint Planning
 * [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=WRLxpraYpQs) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Sprint%201/Sprint%201%20Planning%20-%20Team%20Nexus%20.mp4)
 * [Watch Sprint 2 Planning Video](https://youtu.be/XokLmsMpU0I?si=g63Mke-uNrgecC_5) | [Download the Sprint Planning Video]() 
-* [Watch Sprint 2 Planning Video](https://youtu.be/ZUpOox24b-c) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/tree/main/Documents/Sprint%20Planning) 
+* [Watch Sprint 3 Planning Video](https://youtu.be/ZUpOox24b-c) | [Download the Sprint Planning Video](https://github.com/htmw/2026S-Nexus/tree/main/Documents/Sprint%20Planning) 
           
 ## Retrospectives
 * [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=p3vMPusHCBI) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint%200%20Retrospective%20(Raw)%20-%20Team%20Nexus%20(720p%2C%20h264).mp4)
 * [Watch Sprint 1 Retrospective Video](https://youtu.be/gKYW0aPg3P0) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint-1%20Retrospective.mp4)
 * [Watch Sprint 2 Retrospective Video](https://youtu.be/Pj25MEu_Fjw) | [Download the Retrospective video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Retrospectives/Sprint-2%20Retrospective.mp4)
+* [Watch Sprint 3 Retrospective Video]() | [Download the Retrospective video]()
 
 ## Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%202.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20.pdf)
