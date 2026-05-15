@@ -6,13 +6,13 @@ is a smart, emotion-tracking tool that provides real-time sentiment analysis, mo
 Unlike traditional journaling apps that lack emotional analytics or structure, our application combines journaling with AI-driven insights to help users recognize patterns, prevent burnout, and improve emotional well-being.
 
 # Team Members
-|<img width="200" height="200" alt="Wong" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Henry-Wong.png.webp" /> | <img width="200" height="200" alt="Krishna" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Krishna%20Pothana.png" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Chintan-kotadiya.jpeg" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Rafaela.JPG" /> |
-| :---: | :---: | :---: | :---: |
+ | <img width="200" height="200" alt="Krishna" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Krishna%20Pothana.png" /> | <img width="200" height="200" alt="Chintan" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Chintan-kotadiya.jpeg" /> | <img width="200" height="200" alt="Rafaela" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Rafaela.JPG" /> |
+| :---: | :---: | :---: |
 | **Henry Wong** <br> (hwong@pace.edu) <br> AI Advisor/Consultant | **Krishna Pothana** <br> (kp94359n@pace.edu) <br> Scrum Master/Developer | **Chintan Kotadiya** <br> (ck04429n@pace.edu) <br> Developer/Tester | **Rafaela Hollanda** <br> (rp01885n@pace.edu) <br> Team Leader/Developer |
 
-|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/sanket2.jpg" /> |<img width="200" height="200" alt="Sai" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/placeholder.jpg" />
+|<img width="200" height="200" alt="Vanessa" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/vanessa.png" />|<img width="200" height="200" alt="Sanket" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/sanket2.jpg" /> |<img width="200" height="200" alt="Wong" src="https://github.com/htmw/2026S-Nexus/blob/main/Images/Profile-Pictures/Henry-Wong.png.webp" />
 | :---: | :---: | :---: |
-| **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (sm05734n@pace.edu) <br> AI Generalist | **Adithya Sai** <br> (sa47856r@pace.edu) <br> Developer |
+| **Vanessa Agbugba** <br> (va82643n@pace.edu) <br> Front End Developer | **Sanket Matroja** <br> (sm05734n@pace.edu) <br> AI Generalist | **Henry Wong** <br> (hwong@pace.edu) <br> AI Advisor/Consultant |
 
 # Project Design
 
@@ -39,7 +39,7 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 
 # Mind Mirror Final Artifacts
 ### Final MVP Demo
-[Watch MVP Demo Video]() | [Download MVP Demo Video]()
+[Watch MVP Demo Video](https://youtu.be/BAblxMauw4U?si=ncRWey_5kqnYxpEc) | [Download MVP Demo Video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%203%20Demo.mp4)
 ## Application Manuals
 ### User Manual
 [View User & Deployment Manual as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20%26%20Deployment%20Manual/Mind%20Mirror%20Deployment%20%26%20User%20Manual.pdf) | [Download User & Deployment Manual as Word Document](https://github.com/htmw/2026S-Nexus/blob/main/Documents/User%20%26%20Deployment%20Manual/Mind%20Mirror%20Deployment%20%26%20User%20Manual.docx)
@@ -69,10 +69,10 @@ Unlike traditional journaling apps that lack emotional analytics or structure, o
 * [Sprint 2 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
 ### Sprint 3
-* [Watch Deliverable 4 Presentation Video](https://youtu.be/2tPPpdCXf8c)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%203%20Recording.mp4)
+* [Watch Deliverable 4 Presentation Video](https://youtu.be/2tPPpdCXf8c)  | [Download the presentation video](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint-3%20Recording.mp4)
 * [View Deliverable 4 Presentation Slides as PPT](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%203%20Presentation.pptx) | [View the presentation slides as PDF](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Presentations/Sprint%203%20Slides.pdf)
-* [Watch MVP Demo]() | [Download MVP Demo]()
-* [Sprint 3 Prototype]() 
+* [Watch MVP Demo](https://youtu.be/BAblxMauw4U?si=ncRWey_5kqnYxpEc) | [Download MVP Demo](https://github.com/htmw/2026S-Nexus/blob/main/Documents/Demos/Sprint%203%20Demo.mp4)
+* [Sprint 3 Prototype](https://youtu.be/BAblxMauw4U?si=ncRWey_5kqnYxpEc) 
 * [Sprint 3 Source Code](https://github.com/htmw/2026S-Nexus/tree/feature/integration)
 
 ## Sprint Burndown Charts and Completed Tasks
